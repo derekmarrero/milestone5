@@ -29,6 +29,19 @@ body {
     background-color: rgba(255, 230, 100, 0.3);
 }
 
+.image-container {
+    margin-top: 20px;
+    width: 100%;
+}
+
+.hero-image {
+    width: 100%;            
+    height: auto;          
+    display: block;          
+    border-radius: 6px;      
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.15); 
+}
+
 .footer-area {
     grid-column: 2 / 8;
     grid-row: 4;
