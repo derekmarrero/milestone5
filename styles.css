@@ -9,7 +9,7 @@ body {
     grid-row: 1;
     background-color: #262626;
     color: #ffffff;
-    padding: 8px 20px;
+    padding: 14px 20px;
 }
 
 .top-bar-inner {
@@ -21,16 +21,14 @@ body {
     gap: 20px;
 }
 
-.crest-link {
-    display: flex;
-    align-items: center;
-    text-decoration: none;
-}
-
-.crest-img {
-    height: 36px;
-    width: auto;
-    display: block;
+.crest-badge {
+    background-color: #c8102e;
+    color: #f1bf00;
+    font-weight: bold;
+    font-size: 14px;
+    padding: 6px 10px;
+    border-radius: 4px;
+    letter-spacing: 1px;
 }
 
 .main-nav {
