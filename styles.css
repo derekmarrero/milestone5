@@ -29,13 +29,13 @@ body {
     gap: 20px;
 }
 
-.crest-link {
+.badge-link {
     display: flex;
     align-items: center;
     text-decoration: none;
 }
 
-.crest-img {
+.badge-img {
     height: 44px;
     width: auto;
     display: block;
